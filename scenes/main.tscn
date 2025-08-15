@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3 uid="uid://b6wns6w3p8xb1"]
+
+[ext_resource type="PackedScene" uid="uid://co617u1u5srv1" path="res://scenes/TestLevel.tscn" id="1_o5qli"]
+
+[node name="Main" type="Node2D"]
+
+[node name="TestLevel" parent="." instance=ExtResource("1_o5qli")]
+
+[node name="CollisionShape2D" parent="TestLevel/Player" index="1"]
+position = Vector2(-63, 243)
+
+[node name="Camera2D" type="Camera2D" parent="TestLevel/Player" index="2"]
+position = Vector2(-69, 237)
+limit_left = -320
+limit_top = -200
+limit_right = 1600
+limit_bottom = 400
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+
+[editable path="TestLevel"]
